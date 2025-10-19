@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Najnovšie letecké správy</title>
+  <!-- Google Font: Merriweather для новин -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Merriweather', serif;
+      background-color: #ffffff;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #08101a;
+      padding: 15px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #ffffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #ff4c4c; }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 { margin: 0 0 10px 0; color: #333; font-size: 2rem; }
+    .hero p { color: #555; }
+    main { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .news-card {
+      background-color: #ff4c4c;
+      color: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+    .news-card h2 { margin-top: 0; }
+    .news-card img { width: 100%; border-radius: 8px; margin: 15px 0; }
+    .alg-block {
+      background-color: #f2f2f2;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    ol { margin: 10px 0 0 20px; }
+    li { margin-bottom: 8px; }
+    footer {
+      background-color: #08101a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .author-box {
+      display: inline-block;
+      background-color: #ff4c4c;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 6px;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    @media (max-width:600px){
+      nav a { margin: 0 8px; font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#tenerife">Tenerife</a>
+      <a href="#airfrance">Air France 447</a>
+      <a href="#mh370">MH370</a>
+      <a href="#algorithms">Algoritmy</a>
+      <a href="#zaver">Záver</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Najnovšie letecké správy</h1>
+    <p>Správy o najznámejších leteckých katastrofách a bezpečnostných zmenách</p>
+  </div>
+
+  <main>
+    <section id="tenerife" class="news-card">
+      <h2>Tenerife (1977)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/KLM-PanAm_Tenerife.jpg" alt="Tenerife 1977">
+      <p>Najväčšia letecká nehda podľa počtu obetí. Dva Boeing 747 sa zrazili na dráhe kvôli nedorozumeniu medzi posadkov a riadením letovej prevádzky. Táto tragédia urýchlila zavedenie standardov komunikácie a tímovej spolupráce v kokpite (CRM).</p>
+    </section>
+
+    <section id="airfrance" class="news-card">
+      <h2>Air France 447 (2009)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Air_France_447_recovery.jpg" alt="Air France 447">
+      <p>Airbus A330 sa zrútil do Atlantiku po zlyhaní snímačov rýchlosti. Vysetrovanie ukázalo potrebu lepšieho výcviku pilotov pre manuálne riadenie pri vysokých výškach.</p>
+    </section>
+
+    <section id="mh370" class="news-card">
+      <h2>Malaysia Airlines MH370 (2014)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/MH370_Search_Area_Map.png" alt="MH370 map">
+      <p>Boeing 777 zmizol so 239 osobami na palube. Tento prípad zlepsil globálne sledovanie letov a prenos telemetrie v reálnom čase.</p>
+    </section>
+
+    <section id="algorithms" class="alg-block">
+      <h2>Algoritmy vyšetrovania</h2>
+      <ol>
+        <li>Zabezpečenie miest nehody a záchranné práce.</li>
+        <li>Zber dôkazov (čierne skrinky, trosky, záznamy ATC).</li>
+        <li>Analýza dát a rekonštrukcia udalostí.</li>
+        <li>Identifikácia príčin a odporúčaní na zlepšenie bezpečnosti.</li>
+      </ol>
+    </section>
+
+    <section id="zaver" class="news-card">
+      <h2>Záver</h2>
+      <p>Aj keď každá katastrof je tragédia, výsledné zmeny zlepšili globálnu bezpečnosť letectva. Dnešné lety sú bezpečnejšie než kedykoľvek predtým.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2025 Projekt leteckej bezpečnosti</div>
+    <div class="author-box">Vytvoril: Vihovskyi Vladislav Volodymyrovič </div>
+  </footer>
+</body>
+</html>
